@@ -1,1 +1,1 @@
-Portfolio project contains sensitive information about myself gained in one place. Thanks to that my future potential employees can easily see what is my level of programming.
+Portfolio project contains information about myself gained in one place. Thanks to that my future potential employees can easily see what is my level of programming.
